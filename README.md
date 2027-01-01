@@ -59,5 +59,5 @@ Creating the nightly job in `05` may fail on FreeSQL, or if the job already exis
 - A new account has no history, so its first payment cannot be checked.
 - The GPS distance function is ready, but no rule uses it yet.
 
-## Team
-Trinanjan Das, Samriddhi Sengupta and Ritwika Banerjee, B.Tech IT, IEM Kolkata. AI assistants were used for coding help.
+## Credits
+A group project by a team of three B.Tech IT students at IEM Kolkata, published by Trinanjan Das. AI assistants were used for coding help.
