@@ -21,6 +21,7 @@ BEGIN
   SELECT AVG(amount) INTO v_avg
   FROM   transactions
   WHERE  account_id = v_acc AND txn_id <> p_txn_id
+  AND    status = 'SUCCESS'
   AND    txn_time >= SYSTIMESTAMP - INTERVAL '30' DAY;
 
   IF v_avg IS NOT NULL AND v_amt > 5 * v_avg THEN
