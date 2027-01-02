@@ -55,7 +55,6 @@ Creating the nightly job in `05` may fail on FreeSQL, or if the job already exis
 ## Limitations
 - The rules are fixed. This version has no machine learning model.
 - The demo data is very small, so it does not measure accuracy.
-- A flagged payment still counts in the account's average, so it can hide the next large payment.
 - A new account has no history, so its first payment cannot be checked.
 - The GPS distance function is ready, but no rule uses it yet.
 
